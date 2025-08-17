@@ -1,0 +1,13 @@
+# Node / Typescript / Vite / Netlify
+node_modules/
+dist/
+dist-ssr/
+.svelte-kit/
+.netlify/
+.vercel/
+*.log
+.env
+.env.*
+*.local
+.DS_Store
+coverage/
